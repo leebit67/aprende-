@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proyecto Final - Evolución de la Computadora</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf3fa;
+    color: #263445;
+    line-height: 1.7;
+}
+
+header {
+    background: #102c50;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    color: #c9e2ff;
+}
+
+nav {
+    background: #174c80;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    margin: 3px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    background: #2876ad;
+}
+
+section {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px #00000012;
+    scroll-margin-top: 90px;
+}
+
+h2 {
+    color: #174c80;
+    font-size: 27px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #2876ad;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #174c80;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 13px;
+    text-align: justify;
+}
+
+ul {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.portada {
+    text-align: center;
+    background: linear-gradient(135deg,#102c50,#2876ad);
+    color: white;
+    padding: 60px 30px;
+}
+
+.portada h2 {
+    color: white;
+    border: none;
+    font-size: 34px;
+}
+
+.portada p {
+    text-align: center;
+}
+
+.datos {
+    background: #e6f0fa;
+    color: #173653;
+    padding: 22px;
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 650px;
+    text-align: left;
+}
+
+.datos p {
+    text-align: left;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 18px;
+    margin: 20px 0;
+}
+
+.tarjeta {
+    background: #edf5fd;
+    border-left: 5px solid #2876ad;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+}
+
+.boton {
+    display: inline-block;
+    background: #174c80;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    margin: 15px 5px;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background: #2876ad;
+}
+
+.navegacion {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.tabla th, .tabla td {
+    border: 1px solid #ccd8e5;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabla th {
+    background: #174c80;
+    color: white;
+}
+
+.tabla tr:nth-child(even) {
+    background: #edf5fd;
+}
+
+.fuentes a {
+    color: #174c80;
+    font-weight: bold;
+}
+
+footer {
+    background: #102c50;
+    color: white;
+    text-align: center;
+    padding: 28px;
+    margin-top: 35px;
+}
+
+footer p {
+    text-align: center;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 7px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .portada h2 {
+        font-size: 25px;
+    }
+
+    .tabla {
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>EVOLUCIÓN DE LA COMPUTADORA</h1>
+    <p>Componentes, funcionamiento y avances tecnológicos</p>
+    <p>Proyecto Final de Soporte Técnico</p>
+</header>
+
+<nav>
+    <a href="#portada">Inicio</a>
+    <a href="#historia">Historia</a>
+    <a href="#internos">Componentes internos</a>
+    <a href="#externos">Componentes externos</a>
+    <a href="#funcionamiento">Funcionamiento</a>
+</nav>
+
+<!-- PORTADA -->
+
+<section class="portada" id="portada">
+
+    <h2>La Evolución, Componentes y Funcionamiento de la Computadora</h2>
+
+    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+    alt="Computadora portátil moderna">
+
+    <p>
+    Bienvenidos a este sitio web educativo. Aquí conoceremos
+    la historia de las computadoras, sus componentes principales,
+    su funcionamiento y la importancia de la tecnología
+    en nuestra vida cotidiana.
+    </p>
+
+    </div>
+
+    <a class="boton" href="#historia">Comenzar recorrido</a>
+
+</section>
+
+<!-- PAGINA 1: HISTORIA -->
+
+<section id="historia">
+
+<h2>1. Historia y evolución de la computadora</h2>
+
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+alt="Tecnología informática">
+
+<h3>Antecedentes de la computadora</h3>
+
+<p>
+Antes de existir las computadoras modernas, las personas
+utilizaban herramientas para facilitar los cálculos matemáticos.
+Uno de los instrumentos más antiguos fue el ábaco.
+Posteriormente aparecieron máquinas mecánicas que permitían
+realizar operaciones matemáticas.
+</p>
+
+<h3>Primera generación</h3>
+
+<p>
+Las computadoras de primera generación utilizaban tubos al vacío.
+Eran máquinas enormes, consumían mucha electricidad,
+producían bastante calor y tenían una capacidad limitada.
+</p>
+
+<h3>Segunda generación</h3>
+
+<p>
+En esta generación se reemplazaron los tubos al vacío por
+transistores. Esto permitió fabricar computadoras más pequeñas,
+rápidas y eficientes.
+</p>
+
+<h3>Tercera generación</h3>
+
+<p>
+Aparecieron los circuitos integrados, que permitieron
+reducir el tamaño de los equipos y mejorar su velocidad.
+También aumentó la confiabilidad de las computadoras.
+</p>
+
+<h3>Cuarta generación</h3>
+
+<p>
+Se desarrolló el microprocesador y aparecieron las computadoras
+personales. Estos equipos comenzaron a utilizarse en hogares,
+escuelas y oficinas.
+</p>
+
+<h3>Quinta generación</h3>
+
+<p>
+Se caracteriza por los avances en inteligencia artificial,
+mayor capacidad de procesamiento, conexión a internet
+y dispositivos tecnológicos cada vez más modernos.
+</p>
+
+<h3>Principales avances tecnológicos</h3>
+
+<div class="tarjetas">
+
+    <div class="tarjeta">
+        <h3>Velocidad</h3>
+        <p>Los procesadores actuales realizan millones de operaciones en poco tiempo.</p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Almacenamiento</h3>
+        <p>Los equipos modernos permiten guardar grandes cantidades de información.</p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Tamaño</h3>
+        <p>Las computadoras pasaron de ocupar habitaciones a caber en un escritorio o una mochila.</p>
+    </div>
+
+    <div class="tarjeta">
+        <h3>Conectividad</h3>
+        <p>Actualmente podemos conectarnos a internet y compartir información.</p>
+    </div>
+
+</div>
+
+<h3>Comparación entre computadoras antiguas y actuales</h3>
+
+<table class="tabla">
+<tr>
+    <th>Característica</th>
+    <th>Computadora antigua</th>
+    <th>Computadora actual</th>
+</tr>
+<tr>
+    <td>Tamaño</td>
+    <td>Muy grande</td>
+    <td>Más pequeña</td>
+</tr>
+<tr>
+    <td>Procesador</td>
+    <td>Menor capacidad</td>
+    <td>Mayor rendimiento</td>
+</tr>
+<tr>
+    <td>Memoria</td>
+    <td>Capacidad limitada</td>
+    <td>Mayor capacidad RAM</td>
+</tr>
+<tr>
+    <td>Almacenamiento</td>
+    <td>Dispositivos antiguos</td>
+    <td>HDD y SSD</td>
+</tr>
+<tr>
+    <td>Velocidad</td>
+    <td>Más lenta</td>
+    <td>Más rápida</td>
+</tr>
+</table>
+
+<h3>Importancia de las computadoras actualmente</h3>
+
+<p>
+Las computadoras son fundamentales en la educación, medicina,
+comunicación, industria, comercio y entretenimiento.
+Permiten investigar, trabajar, estudiar y procesar información
+de una manera más rápida y eficiente.
+</p>
+
+<div class="navegacion">
+<a class="boton" href="#portada">Volver al inicio</a>
+<a class="boton" href="#internos">Siguiente página</a>
+</div>
+
+</section>
+
+<!-- PAGINA 2: COMPONENTES INTERNOS -->
+
+<section id="internos">
+
+<h2>2. Componentes internos de la computadora</h2>
+
+<img src="https://images.unsplash.com/photo-1591488320449-011701bb6704"
+alt="Hardware y componentes de computadora">
+
+<p>
+Los componentes internos son las piezas que se encuentran
+dentro del gabinete de una computadora. Cada uno cumple
+una función importante para permitir que el equipo funcione.
+</p>
+
+<h3>Placa madre o motherboard</h3>
+<p>
+Es la tarjeta principal de la computadora. En ella se conectan
+el procesador, la memoria RAM, el almacenamiento y otros
+componentes. Permite la comunicación entre ellos.
+</p>
+
+<h3>Procesador o CPU</h3>
+<p>
+Es considerado el cerebro de la computadora porque ejecuta
+instrucciones y realiza operaciones matemáticas y lógicas.
+Su rendimiento influye en la velocidad del equipo.
+</p>
+
+<h3>Memoria RAM</h3>
+<p>
+Es una memoria temporal que almacena los datos y programas
+que se están utilizando. Cuando apagamos la computadora,
+la información que contiene se pierde.
+</p>
+
+<h3>Memoria ROM</h3>
+<p>
+Contiene instrucciones permanentes o necesarias para el inicio
+del sistema. Conserva su información aunque el equipo esté apagado.
+</p>
+
+<h3>Disco duro HDD</h3>
+<p>
+Es una unidad de almacenamiento que utiliza discos magnéticos
+para guardar archivos, programas, documentos, fotografías y videos.
+</p>
+
+<h3>Unidad SSD</h3>
+<p>
+Es un dispositivo de almacenamiento que utiliza memoria flash.
+No tiene piezas móviles y generalmente permite iniciar el sistema
+y abrir programas con mayor velocidad que un HDD.
+</p>
+
+<h3>Fuente de alimentación</h3>
+<p>
+Es la encargada de transformar y suministrar la energía eléctrica
+necesaria para que funcionen los componentes internos.
+</p>
+
+<h3>Tarjeta gráfica o de video</h3>
+<p>
+Procesa la información visual y genera las imágenes que
+se muestran en el monitor. Es importante para videojuegos,
+diseño gráfico y edición de videos.
+</p>
+
+<h3>Tarjeta de sonido</h3>
+<p>
+Gestiona la entrada y salida del audio, permitiendo utilizar
+micrófonos, altavoces y audífonos.
+</p>
+
+<h3>Tarjeta de red</h3>
+<p>
+Permite conectar la computadora a una red local o a internet,
+mediante conexiones cableadas o inalámbricas.
+</p>
+
+<h3>Sistema de refrigeración</h3>
+<p>
+Está formado por ventiladores y disipadores que ayudan
+a controlar la temperatura de los componentes y evitar
+el sobrecalentamiento.
+</p>
+
+<h3>Cables y conectores internos</h3>
+<p>
+Permiten transportar energía y datos entre los diferentes
+componentes de la computadora.
+</p>
+
+<h3>Importancia de los componentes internos</h3>
+
+<p>
+Todos los componentes trabajan de manera coordinada.
+La placa madre conecta las piezas, el procesador ejecuta
+las instrucciones, la memoria RAM mantiene temporalmente
+los datos y el almacenamiento conserva los archivos.
+</p>
+
+<h3>¿Qué sucede si falla un componente?</h3>
+
+<ul>
+<li>Si falla la RAM, pueden aparecer bloqueos y errores.</li>
+<li>Si falla el almacenamiento, podemos perder acceso a nuestros archivos.</li>
+<li>Si falla la fuente de alimentación, el equipo puede no encender.</li>
+<li>Si falla la refrigeración, puede producirse sobrecalentamiento.</li>
+</ul>
+
+<div class="navegacion">
+<a class="boton" href="#portada">Volver al inicio</a>
+<a class="boton" href="#externos">Siguiente página</a>
+</div>
+
+</section>
+
+<!-- PAGINA 3: COMPONENTES EXTERNOS -->
+
+<section id="externos">
+
+<h2>3. Componentes externos y periféricos</h2>
+
+<img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+alt="Teclado y periféricos">
+
+<p>
+Los componentes externos son dispositivos que se encuentran
+fuera del gabinete o que el usuario conecta a la computadora.
+Permiten introducir información, recibir resultados e interactuar
+con el equipo.
+</p>
+
+<h3>Dispositivos de entrada</h3>
+
+<p>
+Son aquellos que permiten ingresar información y órdenes
+a la computadora.
+</p>
+
+<div class="tarjetas">
+
+<div class="tarjeta">
+<h3>Teclado</h3>
+<p>Permite escribir letras, números y comandos.</p>
+</div>
+
+<div class="tarjeta">
+<h3>Mouse</h3>
+<p>Permite mover el puntero y seleccionar elementos.</p>
+</div>
+
+<div class="tarjeta">
+<h3>Micrófono</h3>
+<p>Captura sonidos y permite introducir la voz.</p>
+</div>
+
+<div class="tarjeta">
+<h3>Webcam</h3>
+<p>Captura imágenes y videos.</p>
+</div>
+
+<div class="tarjeta">
+<h3>Escáner</h3>
+<p>Digitaliza documentos e imágenes.</p>
+</div>
+
+</div>
+
+<h3>Dispositivos de salida</h3>
+
+<p>
+Son aquellos que muestran o reproducen los resultados
+del procesamiento de la computadora.
+</p>
+
+<div class="tarjetas">
+
+<div class="tarjeta">
+<h3>Monitor</h3>
+<p>Muestra imágenes, textos y videos.</p>
+</div>
+
+<div class="tarjeta">
+<h3>Impresora</h3>
+<p>Permite imprimir documentos en papel.</p>
+</div>
+
+<div class="tarjeta">
+<h3>Altavoces</h3>
+<p>Reproducen sonidos y música.</p>
+</div>
+
+<div class="tarjeta">
+<h3>Audífonos</h3>
+<p>Permiten escuchar audio de manera individual.</p>
+</div>
+
+</div>
+
+<h3>Dispositivos de entrada y salida</h3>
+
+<p>
+Son dispositivos que permiten recibir y enviar información.
+</p>
+
+<ul>
+<li><b>Pantalla táctil:</b> muestra información y recibe instrucciones mediante el tacto.</li>
+<li><b>Memoria USB:</b> permite guardar y transferir archivos.</li>
+<li><b>Disco externo:</b> permite almacenar y recuperar información.</li>
+</ul>
+
+<h3>Otros dispositivos externos</h3>
+
+<p>
+El gabinete o chasis protege y sostiene los componentes internos.
+También existen lectores de CD, DVD y Blu-ray, utilizados
+para leer discos ópticos.
+</p>
+
+<h3>Importancia de los periféricos</h3>
+
+<p>
+Los periféricos permiten que el usuario pueda comunicarse
+con la computadora. Gracias a ellos podemos escribir,
+observar información, escuchar sonidos, imprimir documentos
+y realizar muchas actividades.
+</p>
+
+<h3>Ejemplos de uso cotidiano</h3>
+
+<ul>
+<li>Utilizamos el teclado para escribir tareas escolares.</li>
+<li>Usamos el mouse para seleccionar archivos.</li>
+<li>Observamos los resultados en el monitor.</li>
+<li>Utilizamos la impresora para obtener documentos en papel.</li>
+<li>Escuchamos clases y videos mediante audífonos.</li>
+</ul>
+
+<div class="navegacion">
+<a class="boton" href="#portada">Volver al inicio</a>
+<a class="boton" href="#funcionamiento">Siguiente página</a>
+</div>
+
+</section>
+
+<!-- PAGINA 4: FUNCIONAMIENTO -->
+
+<section id="funcionamiento">
+
+<h2>4. Funcionamiento de la computadora y conclusión</h2>
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+alt="Computadora en funcionamiento">
+
+<h3>¿Cómo funciona una computadora?</h3>
+
+<p>
+Una computadora funciona mediante cuatro procesos principales:
+entrada, procesamiento, almacenamiento y salida de información.
+Estos procesos permiten recibir datos, transformarlos y presentar
+resultados al usuario.
+</p>
+
+<div class="tarjetas">
+
+<div class="tarjeta">
+<h3>1. Entrada</h3>
+<p>El usuario introduce información mediante el teclado, mouse o micrófono.</p>
+</div>
+
+<div class="tarjeta">
+<h3>2. Procesamiento</h3>
+<p>El procesador ejecuta instrucciones y realiza las operaciones necesarias.</p>
+</div>
+
+<div class="tarjeta">
+<h3>3. Almacenamiento</h3>
+<p>Los datos se guardan en el disco duro o SSD y se utilizan temporalmente en la RAM.</p>
+</div>
+
+<div class="tarjeta">
+<h3>4. Salida</h3>
+<p>Los resultados se muestran mediante el monitor, altavoces o impresora.</p>
+</div>
+
+</div>
+
+<h3>Ejemplo práctico del funcionamiento</h3>
+
+<p>
+Cuando escribimos un documento, utilizamos el teclado para
+introducir las palabras. El procesador ejecuta las instrucciones,
+la memoria RAM mantiene temporalmente los datos y el disco duro
+o SSD permite guardar el documento. Finalmente, el monitor
+muestra el resultado.
+</p>
+
+<h3>Comparación entre equipos antiguos y modernos</h3>
+
+<p>
+Las computadoras antiguas tenían procesadores menos potentes,
+poca memoria RAM y dispositivos de almacenamiento limitados.
+En cambio, los equipos modernos tienen procesadores más rápidos,
+mayor capacidad de memoria y unidades SSD.
+</p>
+
+<p>
+Además, las computadoras actuales permiten conectarse a internet,
+ejecutar varios programas y realizar tareas complejas con mayor
+facilidad.
+</p>
+
+<h3>Mantenimiento preventivo de una computadora</h3>
+
+<p>
+El mantenimiento preventivo consiste en realizar actividades
+para conservar el equipo en buenas condiciones y evitar fallas.
+</p>
+
+<ul>
+<li>Limpiar periódicamente el teclado, monitor y gabinete.</li>
+<li>Evitar que los ventiladores acumulen polvo.</li>
+<li>Mantener actualizado el sistema operativo.</li>
+<li>Utilizar un antivirus y evitar archivos sospechosos.</li>
+<li>Revisar los cables y conexiones.</li>
+<li>Realizar copias de seguridad de los archivos importantes.</li>
+<li>Evitar líquidos cerca de los equipos electrónicos.</li>
+</ul>
+
+<h3>Uso responsable de la tecnología</h3>
+
+<p>
+Es importante utilizar las computadoras de manera responsable,
+proteger nuestra información personal, utilizar contraseñas
+seguras y respetar las normas de seguridad informática.
+</p>
+
+<h3>¿Por qué es importante conocer una computadora?</h3>
+
+<p>
+Conocer sus componentes y funcionamiento nos permite identificar
+posibles problemas, utilizar correctamente sus recursos y
+realizar tareas básicas de mantenimiento técnico.
+</p>
+
+<h3>Conclusión personal</h3>
+
+<p>
+En conclusión, las computadoras han evolucionado mucho con el
+paso del tiempo y se han convertido en herramientas importantes
+para nuestra vida diaria.
+</p>
+
+<p>
+Este proyecto me permitió conocer mejor los componentes internos
+y externos de una computadora, sus funciones y la manera en que
+trabajan juntos para realizar diferentes actividades.
+</p>
+
+<p>
+También aprendí que es importante dar mantenimiento a los equipos,
+cuidarlos y utilizarlos responsablemente. Gracias a los avances
+tecnológicos, hoy podemos estudiar, trabajar, comunicarnos
+e investigar de manera más rápida y eficiente.
+</p>
+
+<h3>Fuentes de información</h3>
+
+<div class="fuentes">
+<ul>
+<li><a href="https://www.ibm.com/history" target="_blank">IBM - Historia de la tecnología</a></li>
+<li><a href="https://www.intel.com" target="_blank">Intel - Procesadores y tecnología</a></li>
+<li><a href="https://edu.gcfglobal.org/es/" target="_blank">GCFGlobal - Educación tecnológica</a></li>
+</ul>
+</div>
+
+<div class="navegacion">
+<a class="boton" href="#portada">Volver al inicio</a>
+</div>
+
+</section>
+
+<footer>
+    <h3 style="color:white;">PROYECTO FINAL DE SOPORTE TÉCNICO</h3>
+    <p>Tercero de Bachillerato</p>
+    <p>Unidad Educativa Particular "Voluntas Dei"</p>
+    <p>2026</p>
+    <p>© Proyecto educativo - Evolución de la computadora</p>
+</footer>
+
+</body>
+</html>
