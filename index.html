@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Proyecto educativo sobre la evolución, los componentes y el funcionamiento de la computadora.">
+<title>Evolución, componentes y funcionamiento de la computadora</title>
+<style>
+:root{--navy:#09233f;--blue:#14558a;--teal:#14a89a;--pale:#eaf4fb;--ink:#26384a;--muted:#617386;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:#f3f7fb;color:var(--ink);line-height:1.7}
+header{background:linear-gradient(120deg,#071b32,#14558a);color:white;text-align:center;padding:28px 18px}
+header .tag{letter-spacing:2px;text-transform:uppercase;font-size:.8rem;color:#a9e8e0;font-weight:bold}
+header h1{font-size:clamp(1.5rem,4vw,2.35rem);line-height:1.2;margin:8px auto;max-width:950px}
+header p{color:#d7e7f5}
+nav{position:sticky;top:0;z-index:20;background:#103d67;display:flex;justify-content:center;flex-wrap:wrap;padding:9px 12px;box-shadow:0 3px 12px #0002}
+nav a{color:white;text-decoration:none;font-size:.92rem;font-weight:bold;padding:9px 12px;border-radius:7px}
+nav a:hover{background:#1b638e;color:#baf5eb}
+.hero{min-height:390px;display:grid;place-items:center;text-align:center;padding:55px 20px;color:white;background:linear-gradient(#061b32bd,#061b32d9),url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=85') center/cover}
+.hero-inner{max-width:850px}
+.hero h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.15;margin-bottom:18px}
+.hero p{font-size:1.1rem;max-width:720px;margin:auto;color:#e6f1fa}
+.btn{display:inline-block;margin-top:24px;padding:12px 22px;border-radius:30px;background:var(--teal);color:white;text-decoration:none;font-weight:bold}
+.btn:hover{background:#0e8278}
+main{max-width:1120px;margin:auto;padding:20px}
+.panel,.info{background:white;border-radius:16px;padding:clamp(20px,4vw,34px);margin:26px 0;box-shadow:0 5px 22px #15395c0c}
+.info h2,.panel h2{color:var(--blue);margin-bottom:16px}
+.info h2{text-align:center}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:13px}
+.info-item{background:var(--pale);border-left:4px solid var(--teal);border-radius:9px;padding:13px 15px}
+.info-item b{display:block;color:var(--blue);font-size:.9rem}
+.panel h2{border-bottom:3px solid var(--teal);padding-bottom:9px;margin-bottom:18px}
+.panel h3{color:#176b87;margin:19px 0 7px}
+.panel p{text-align:justify;margin:9px 0}
+.panel ul,.panel ol{padding-left:24px;margin:10px 0}
+.wide-img{display:block;width:100%;max-height:380px;object-fit:cover;border-radius:12px;margin:17px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:17px;margin:18px 0}
+.card{background:#f0f6fb;border-radius:12px;overflow:hidden;border:1px solid #e0ebf3}
+.card img{width:100%;height:165px;object-fit:cover;display:block}
+.card div{padding:14px}
+.card h3{margin:0 0 7px}
+.callout{background:#e6f7f4;border-left:5px solid var(--teal);padding:16px 18px;border-radius:8px;margin:18px 0}
+.steps{counter-reset:step;list-style:none;padding:0!important}
+.steps li{counter-increment:step;background:#f0f6fb;margin:11px 0;padding:13px 15px 13px 55px;border-radius:9px;position:relative}
+.steps li:before{content:counter(step);position:absolute;left:14px;top:12px;background:var(--blue);color:white;width:28px;height:28px;border-radius:50%;text-align:center;line-height:28px;font-weight:bold}
+.sources a{color:#12618c;overflow-wrap:anywhere}
+footer{background:var(--navy);color:#eaf4fb;text-align:center;padding:28px 16px;margin-top:35px}
+footer p{margin:5px}
+.toplink{display:inline-block;margin-top:12px;color:#a9e8e0;text-decoration:none}
+@media(max-width:650px){nav{position:relative}nav a{font-size:.83rem;padding:7px 9px}.hero{min-height:340px}main{padding:12px}.panel,.info{margin:16px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="tag">Proyecto final · Soporte Técnico</div>
+  <h1>Evolución, componentes y funcionamiento de la computadora</h1>
+  <p>Un recorrido por la tecnología que transforma nuestra vida diaria</p>
+</header>
+
+<nav aria-label="Navegación principal">
+  <a href="#inicio">Inicio</a>
+  <a href="#historia">Historia</a>
+  <a href="#internos">Componentes internos</a>
+  <a href="#externos">Componentes externos</a>
+  <a href="#funcionamiento">Funcionamiento</a>
+  <a href="#conclusion">Conclusión</a>
+  <a href="#fuentes">Fuentes</a>
+</nav>
+
+<section class="hero" id="inicio">
+  <div class="hero-inner">
+    <h2>La computadora: evolución, partes y funcionamiento</h2>
+    <p>Conoce cómo surgieron las computadoras, cuáles son sus componentes y cómo trabajan en conjunto para recibir, procesar, almacenar y presentar información.</p>
+    <a class="btn" href="#historia">Explorar el contenido</a>
+  </div>
+</section>
+
+<main>
+<section class="info" aria-label="Datos del proyecto">
+  <h2>Datos informativos del proyecto</h2>
+  <div class="info-grid">
+    <div class="info-item"><b>Área</b>Soporte Técnico / Informática</div>
+    <div class="info-item"><b>Tema</b>Evolución, componentes y funcionamiento de la computadora</div>
+    <div class="info-item"><b>Curso</b>Tercero de Bachillerato</div>
+    <div class="info-item"><b>Estudiante</b>David Josue Murillo Vivar</div>
+    <div class="info-item"><b>Docente</b>Miss Sandy Choez</div>
+    <div class="info-item"><b>Institución</b>Unidad eductiva Voluntas dei</div>
+    <div class="info-item"><b>Fecha de elaboración</b>8 de diciembre de 2026</div>
+    <div class="info-item"><b>Fecha de presentación</b>18/12/26</div>
+  </div>
+</section>
+
+<section class="panel" id="historia">
+  <h2>1. Historia y evolución de la computadora</h2>
+  <img class="wide-img" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85" alt="Personas utilizando computadoras en un espacio de trabajo">
+  <p>Una computadora es un dispositivo electrónico que recibe datos, los procesa siguiendo instrucciones, puede almacenarlos y presenta resultados. Su desarrollo fue posible gracias a muchos inventos y descubrimientos en matemáticas, electricidad y electrónica.</p>
+  <h3>Antecedentes</h3>
+  <p>Antes de las computadoras electrónicas se utilizaban herramientas como el ábaco y máquinas mecánicas de cálculo. Estos instrumentos ayudaban a resolver operaciones, aunque no podían realizar todas las tareas de una computadora actual.</p>
+  <h3>Primera generación: válvulas de vacío</h3>
+  <p>Las primeras computadoras electrónicas utilizaban válvulas de vacío. Eran enormes, costosas, producían mucho calor y consumían bastante electricidad. Se empleaban principalmente en cálculos científicos, militares y de investigación.</p>
+  <h3>Segunda generación: transistores</h3>
+  <p>Los transistores reemplazaron a las válvulas de vacío. Gracias a ellos, las máquinas se hicieron más pequeñas, confiables y eficientes, y necesitaron menos energía.</p>
+  <h3>Tercera generación: circuitos integrados</h3>
+  <p>Los circuitos integrados reunieron varios componentes electrónicos en una pequeña pieza. Esto permitió mejorar la velocidad, reducir el tamaño de los equipos y facilitar su fabricación.</p>
+  <h3>Cuarta generación: microprocesadores</h3>
+  <p>La creación del microprocesador hizo posible el desarrollo de computadoras personales. Los equipos llegaron a hogares, escuelas y oficinas, y se volvieron herramientas comunes para estudiar y trabajar.</p>
+  <h3>Quinta generación y actualidad</h3>
+  <p>Las computadoras actuales cuentan con procesadores potentes, memorias de gran capacidad, unidades SSD, conexión a internet y tecnologías como la inteligencia artificial. Existen equipos de escritorio, portátiles, tabletas y servidores que cumplen distintas funciones.</p>
+  <div class="callout"><b>Idea principal:</b> con cada generación, las computadoras han aumentado su capacidad y velocidad, mientras disminuyen su tamaño y consumo de energía.</div>
+</section>
+
+<section class="panel" id="internos">
+  <h2>2. Componentes internos de la computadora</h2>
+  <img class="wide-img" src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=1200&q=85" alt="Interior de una computadora con componentes electrónicos">
+  <p>Los componentes internos se encuentran dentro del gabinete. Se conectan entre sí y cada uno cumple una función necesaria para que el equipo pueda trabajar.</p>
+  <div class="cards">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=700&q=80" alt="Placa electrónica y circuitos">
+      <div><h3>Placa madre o motherboard</h3><p>Es la tarjeta principal. En ella se conectan el procesador, la memoria RAM, el almacenamiento y otras tarjetas.</p></div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1592664474496-8a3b6f2f6f0c?auto=format&fit=crop&w=700&q=80" alt="Procesador de computadora">
+      <div><h3>Procesador o CPU</h3><p>Ejecuta instrucciones y realiza operaciones. Se lo conoce como el cerebro del equipo.</p></div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=700&q=80" alt="Módulos de memoria de computadora">
+      <div><h3>Memoria RAM</h3><p>Guarda temporalmente los datos y programas que se están utilizando. Su contenido se pierde al apagar el equipo.</p></div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1531492746076-161ca9bcad58?auto=format&fit=crop&w=700&q=80" alt="Unidad de almacenamiento">
+      <div><h3>HDD y SSD</h3><p>Son unidades que almacenan archivos, programas y el sistema operativo. Los SSD suelen ser más rápidos que los discos duros tradicionales.</p></div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=700&q=80" alt="Fuente de alimentación y cables">
+      <div><h3>Fuente de poder</h3><p>Convierte y distribuye la energía eléctrica adecuada para los componentes internos.</p></div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=700&q=80" alt="Tarjeta gráfica">
+      <div><h3>Tarjeta gráfica</h3><p>Procesa imágenes y videos para mostrarlos en la pantalla. Es importante para diseño, edición y videojuegos.</p></div>
+    </article>
+  </div>
+  <h3>Otros componentes internos</h3>
+  <ul>
+    <li><b>Tarjeta de sonido:</b> procesa las señales de audio para reproducir y grabar sonidos.</li>
+    <li><b>Tarjeta de red:</b> permite conectar la computadora a una red local o a internet.</li>
+    <li><b>Sistema de refrigeración:</b> utiliza ventiladores o disipadores para controlar la temperatura.</li>
+    <li><b>ROM y firmware:</b> contienen instrucciones básicas que ayudan a iniciar y configurar el hardware.</li>
+    <li><b>Cables y conectores:</b> transportan energía y datos entre los diferentes componentes.</li>
+  </ul>
+</section>
+
+<section class="panel" id="externos">
+  <h2>3. Componentes externos y periféricos</h2>
+  <img class="wide-img" src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1200&q=85" alt="Computadora de escritorio con monitor y teclado">
+  <p>Los periféricos son dispositivos que se conectan a la computadora para introducir información, recibir resultados o realizar ambas tareas. Algunos se conectan por cable USB, HDMI o audio; otros funcionan de manera inalámbrica.</p>
+  <div class="cards">
+    <article class="card"><img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=700&q=80" alt="Monitor de computadora"><div><h3>Monitor</h3><p>Muestra textos, imágenes, videos y los resultados del trabajo realizado.</p></div></article>
+    <article class="card"><img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=80" alt="Teclado de computadora"><div><h3>Teclado</h3><p>Permite escribir letras, números, símbolos y comandos.</p></div></article>
+    <article class="card"><img src="https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=700&q=80" alt="Mouse de computadora"><div><h3>Mouse</h3><p>Controla el puntero y permite seleccionar, abrir y mover elementos.</p></div></article>
+    <article class="card"><img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=700&q=80" alt="Altavoz de audio"><div><h3>Parlantes y audífonos</h3><p>Reproducen música, voces, alertas y otros sonidos.</p></div></article>
+    <article class="card"><img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=700&q=80" alt="Micrófono"><div><h3>Micrófono</h3><p>Captura la voz y otros sonidos para grabaciones o videollamadas.</p></div></article>
+    <article class="card"><img src="https://images.unsplash.com/photo-1587826080692-f439cd0b70da?auto=format&fit=crop&w=700&q=80" alt="Cámara web"><div><h3>Cámara web</h3><p>Captura imágenes y video, por ejemplo durante una clase virtual.</p></div></article>
+  </div>
+  <h3>Otros periféricos</h3>
+  <ul>
+    <li><b>Impresora:</b> produce copias físicas de documentos e imágenes.</li>
+    <li><b>Escáner:</b> convierte documentos o fotografías impresas en archivos digitales.</li>
+    <li><b>Lector óptico:</b> lee información de discos CD, DVD o Blu-ray, cuando el equipo dispone de él.</li>
+    <li><b>Memoria USB:</b> permite transportar y guardar archivos.</li>
+  </ul>
+  <h3>Clasificación de los periféricos</h3>
+  <ul>
+    <li><b>Entrada:</b> teclado, mouse, micrófono, cámara y escáner.</li>
+    <li><b>Salida:</b> monitor, parlantes, audífonos e impresora.</li>
+    <li><b>Entrada y salida:</b> pantalla táctil, memoria USB y algunos dispositivos de comunicación.</li>
+  </ul>
+</section>
+
+<section class="panel" id="funcionamiento">
+  <h2>4. Funcionamiento de la computadora</h2>
+  <img class="wide-img" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85" alt="Persona utilizando una computadora portátil">
+  <p>La computadora trabaja siguiendo instrucciones. Sus componentes reciben datos, los procesan, los mantienen temporalmente en memoria, los guardan cuando es necesario y presentan los resultados al usuario.</p>
+  <ol class="steps">
+    <li><b>Entrada de datos:</b> el usuario introduce información mediante el teclado, mouse, micrófono, cámara u otros dispositivos.</li>
+    <li><b>Procesamiento:</b> el procesador ejecuta las instrucciones de los programas y realiza operaciones con los datos.</li>
+    <li><b>Memoria:</b> la RAM mantiene disponibles los datos y programas que se están usando en ese momento.</li>
+    <li><b>Almacenamiento:</b> el HDD o SSD conserva documentos, fotografías, aplicaciones y otros archivos incluso cuando se apaga el equipo.</li>
+    <li><b>Salida de información:</b> los resultados se presentan en el monitor, se reproducen por los parlantes o se imprimen.</li>
+  </ol>
+  <div class="callout"><b>Ejemplo práctico:</b> al escribir una tarea, usamos el teclado para ingresar texto; el procesador trabaja con las instrucciones; la RAM mantiene abierto el programa; guardamos el documento en el SSD o HDD y vemos el resultado en el monitor.</div>
+  <h3>Cuidados y mantenimiento básico</h3>
+  <ul>
+    <li>Apagar correctamente la computadora antes de desconectar sus cables.</li>
+    <li>Mantener el equipo limpio y libre de polvo, especialmente las entradas de ventilación.</li>
+    <li>Evitar colocar líquidos cerca del teclado y del gabinete.</li>
+    <li>Utilizar programas de seguridad y mantener el sistema actualizado.</li>
+    <li>Realizar copias de seguridad de los documentos importantes.</li>
+    <li>No abrir la fuente de poder ni manipular componentes internos sin conocimientos y medidas de seguridad.</li>
+  </ul>
+</section>
+
+<section class="panel" id="conclusion">
+  <h2>5. Conclusión</h2>
+  <p>Las computadoras han evolucionado desde máquinas grandes y limitadas hasta equipos rápidos y versátiles que utilizamos todos los días. Esta evolución ha sido posible gracias a los avances en electrónica, microprocesadores, memorias y sistemas de almacenamiento.</p>
+  <p>Cada componente interno y externo cumple una función importante. La placa madre conecta las piezas, el procesador ejecuta instrucciones, la memoria RAM mantiene los datos de uso inmediato y las unidades de almacenamiento conservan nuestra información. Los periféricos permiten comunicarnos con el equipo.</p>
+  <p>Comprender cómo funciona una computadora nos ayuda a utilizarla correctamente, reconocer posibles fallas y realizar cuidados básicos para prolongar su vida útil. La tecnología es una herramienta fundamental para la educación, el trabajo y la comunicación.</p>
+  <div class="callout"><b>Reflexión final:</b> conocer la computadora no significa solamente saber utilizarla, sino también comprender sus partes, cuidar sus componentes y aprovechar responsablemente sus beneficios.</div>
+</section>
+
+<section class="panel sources" id="fuentes">
+  <h2>6. Fuentes de información</h2>
+  <p>Para ampliar los conocimientos sobre computadoras y sus componentes, se pueden consultar los siguientes recursos educativos y técnicos:</p>
+  <ul>
+    <li><a href="https://www.ibm.com/topics/computer" target="_blank" rel="noopener">IBM – Información sobre computadoras y tecnología</a></li>
+    <li><a href="https://www.intel.com/content/www/us/en/learn/what-is-a-cpu.html" target="_blank" rel="noopener">Intel – ¿Qué es una CPU?</a></li>
+    <li><a href="https://edu.gcfglobal.org/es/informatica/" target="_blank" rel="noopener">GCFGlobal – Cursos y conceptos de informática</a></li>
+    <li><a href="https://www.britannica.com/technology/computer" target="_blank" rel="noopener">Encyclopaedia Britannica – Historia de la computadora</a></li>
+  </ul>
+  <p><small>Las imágenes de esta página se cargan desde Unsplash y requieren conexión a internet.</small></p>
+</section>
+</main>
+
+<footer>
+  <p><b>Proyecto Final de Soporte Técnico</b></p>
+  <p>Evolución, componentes y funcionamiento de la computadora</p>
+  <p>Elaborado por: escribe aquí tu nombre</p>
+  <a class="toplink" href="#inicio">Volver al inicio ↑</a>
+</footer>
+</body>
+</html>
